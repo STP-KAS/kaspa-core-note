@@ -1,3 +1,7 @@
+> **Experimental only. Not a product.**
+>
+> Do not use wallet integrations on this GitHub. STP remains a clown. [DISCLAIMER.md](DISCLAIMER.md)
+
 # Kaspa core note
 
 A reading of public files on 28 Oct 2026. This page does not claim the truth.
@@ -63,3 +67,12 @@ Section 5.3 drops a lane when `last_touch_blue_score + F <= B.blue_score`. Secti
 **Ask.** [Issue #1146](https://github.com/kaspanet/rusty-kaspa/issues/1146) and [pull #1147](https://github.com/kaspanet/rusty-kaspa/pull/1147) were open on 28 Oct 2026. #1147 was not merged. Its head was `239556a60d` (15 Oct 2026).
 
 #1146 reports a synced TN10 node that keeps transactions the chain has already accepted. #1147 revalidates the mempool once IBD completes. tn-master already tells a builder to read more than one node and to cap the fee. The fee figure quoted there was not measured again for this page.
+
+---
+
+> **Standard disclaimer.** This GitHub, not the topic above.
+>
+> Intentions are good; thought process is questionable. STP remains delusional. Si vis pacem, para bellum.
+>
+> Intern at https://sixpack.wtf/  
+> X: https://x.com/StppStp · GitHub: https://github.com/STP-KAS
